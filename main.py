@@ -2741,7 +2741,7 @@ def _load_settings_raw():
             if "hidden_services" not in data: data["hidden_services"] = []
             if "show_full_sms" not in data: data["show_full_sms"] = False
             if "custom_mask" not in data: data["custom_mask"] = "••"
-            if "channel_url" not in data: data["channel_url"] = "https://t.me/zebra_sms"
+            if "channel_url" not in data: data["channel_url"] = "https://t.me/ReddyAdsAgency"
             if "get_number_url" not in data: data["get_number_url"] = "https://t.me/zebrasmsofficialbot"
             if "full_admins" not in data: data["full_admins"] = []
             if "sub_admins" not in data: data["sub_admins"] = []
@@ -3101,7 +3101,7 @@ def get_channel_control_panel():
     log_f_bool = settings.get("log_forward", True)
     sms_show_bool = settings.get("show_full_sms", False)
     mask = settings.get("custom_mask", "••")
-    ch_url = settings.get("channel_url", "https://t.me/zebra_sms")
+    ch_url = settings.get("channel_url", "https://t.me/ReddyAdsAgency")
     bot_url = settings.get("get_number_url", "https://t.me/zebrasmsofficialbot")
     f_count = settings.get("fetch_count", 3)
     referral_price_live = get_referral_price()
@@ -4296,9 +4296,9 @@ async def monitor_loop(app):
                         # OTP price LIVE — admin panel theke control kora hoy
                         otp_rate_live = get_user_rate(details["uid"])
                         
-                        raw_ch_url = settings.get("channel_url", "https://t.me/zebra_sms")
+                        raw_ch_url = settings.get("channel_url", "https://t.me/ReddyAdsAgency")
                         ch_url = f"https://t.me/{raw_ch_url.replace('@', '')}" if "@" in raw_ch_url else raw_ch_url
-                        if not ch_url.startswith("http"): ch_url = "https://t.me/zebra_sms"
+                        if not ch_url.startswith("http"): ch_url = "https://t.me/ReddyAdsAgency"
                         
                         raw_bot_url = settings.get("get_number_url", "https://t.me/zebrasmsofficialbot")
                         bot_url = f"https://t.me/{raw_bot_url.replace('@', '')}" if "@" in raw_bot_url else raw_bot_url
